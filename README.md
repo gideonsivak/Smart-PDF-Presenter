@@ -11,6 +11,8 @@ npm run dev
 
 Build the static application with `npm run build`.
 
+For GitHub Pages, choose **GitHub Actions** under Settings → Pages → Build and deployment. The workflow builds and publishes `dist` when changes reach `main`. The Vite base path is `/Smart-PDF-Presenter/`, matching this repository's Pages URL.
+
 ## Technical notes
 
 - PDFs are read and rendered entirely in the browser with PDF.js. No file content is uploaded or persisted.
